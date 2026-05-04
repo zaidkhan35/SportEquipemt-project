@@ -1,0 +1,5 @@
+userId,name,email,password,role
+admin001,Admin SportsHead,admin@fast.edu.pk,admin123,SPORTS_HEAD
+s001,Ali Khan,ali@fast.edu.pk,pass123,STUDENT
+s002,Sara Ahmed,sara@fast.edu.pk,pass123,STUDENT
+t001,Dr. Aslam,aslam@fast.edu.pk,pass123,TEACHER

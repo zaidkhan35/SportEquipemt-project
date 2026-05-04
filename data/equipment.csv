@@ -1,0 +1,9 @@
+id,name,category,qty,availQty,condition,status,finePerDay
+E001,Cricket Bat,Cricket,10,10,GOOD,AVAILABLE,50.0
+E002,Football,Football,8,8,GOOD,AVAILABLE,50.0
+E003,Basketball,Basketball,6,6,FAIR,AVAILABLE,50.0
+E004,Badminton Racket,Badminton,12,12,GOOD,AVAILABLE,50.0
+E005,Volleyball,Volleyball,5,5,GOOD,AVAILABLE,50.0
+E006,Tennis Racket,Tennis,4,4,FAIR,AVAILABLE,50.0
+E007,Hockey Stick,Hockey,8,8,GOOD,AVAILABLE,50.0
+E008,Table Tennis Bat,Table Tennis,10,10,GOOD,AVAILABLE,50.0
